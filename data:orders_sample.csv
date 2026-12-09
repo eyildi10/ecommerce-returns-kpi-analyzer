@@ -1,0 +1,9 @@
+order_id,order_date,category,shipping_method,order_value_eur,returned,return_reason
+ORD-1001,2026-10-02,Fashion,Standard,89.90,1,Size_Fit
+ORD-1002,2026-10-02,Electronics,Express,249.00,0,None
+ORD-1003,2026-10-03,Home,Standard,54.50,1,Damaged
+ORD-1004,2026-10-04,Fashion,Express,129.00,1,Size_Fit
+ORD-1005,2026-10-05,Beauty,Standard,39.90,0,None
+ORD-1006,2026-10-06,Fashion,Standard,74.00,0,None
+ORD-1007,2026-10-07,Home,Express,112.00,0,None
+ORD-1008,2026-10-08,Electronics,Standard,179.00,1,Not_As_Expected
